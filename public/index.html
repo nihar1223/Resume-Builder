@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Resume Builder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Resume Builder</h1>
+
+  <!-- Form -->
+  <div class="form">
+    <input type="text" id="name" placeholder="Full Name">
+    <input type="text" id="title" placeholder="Job Title">
+    <input type="text" id="email" placeholder="Email">
+    <input type="text" id="phone" placeholder="Phone">
+    <textarea id="summary" placeholder="Summary"></textarea>
+    <textarea id="skills" placeholder="Skills (comma separated)"></textarea>
+    <textarea id="projects" placeholder="Projects (title: description, one per line)"></textarea>
+    <textarea id="experience" placeholder="Experience (company: role, dates, description, one per line)"></textarea>
+    <textarea id="education" placeholder="Education (school: degree, dates, one per line)"></textarea>
+
+    <!-- Photo Upload -->
+    <label>Upload Profile Photo:</label>
+    <input type="file" id="profilePic" accept="image/*">
+
+    <!-- Template Selector -->
+    <h3>Select Template</h3>
+    <select id="templateChoice">
+      <option value="template1">Classic</option>
+      <option value="template2">Two Column</option>
+      <option value="template3">Modern Card</option>
+    </select>
+
+    <button onclick="openResume()">Generate Resume</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

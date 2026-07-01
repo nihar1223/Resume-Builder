@@ -1,0 +1,51 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  background: #f4f4f4;
+}
+
+.form input, .form textarea {
+  display: block;
+  margin: 10px 0;
+  width: 400px;
+  padding: 8px;
+}
+
+button {
+  padding: 10px 15px;
+  background: #3498db;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+button:hover {
+  background: #2980b9;
+}
+
+.info-details {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.category-titles {
+  color: #2c3e50;
+  margin-top: 20px;
+}
+
+/* Classic */
+.template1 { background: #fffbe6; padding: 20px; border: 2px solid #333; }
+
+/* Two Column */
+.template2 { display: flex; border: 2px solid #333; border-radius: 10px; }
+.template2 .left { width: 35%; background: #2c3e50; color: white; padding: 20px; }
+.template2 .right { width: 65%; background: #ecf0f1; padding: 20px; }
+
+/* Modern Card */
+.template3 { background: #fafafa; border-radius: 10px; box-shadow: 0 0 15px rgba(0,0,0,0.3); }
+.template3 header { background: linear-gradient(to right, #ff7e5f, #feb47b); color: white; padding: 15px; border-radius: 10px 10px 0 0; }
+.template3 section { margin: 15px; }
+.template1 img, .template2 img, .template3 img {
+  margin: 10px 0;
+  border: 3px solid #3498db;
+}
